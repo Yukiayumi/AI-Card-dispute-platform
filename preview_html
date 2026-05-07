@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Business Value Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans">
+
+    <header class="border-b border-slate-800 p-6 flex justify-between items-center bg-slate-900/50 backdrop-blur-md sticky top-0 z-50">
+        <div>
+            <h1 class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                <i class="fa-solid fa-microchip mr-2"></i>ORCHESTRA AI
+            </h1>
+            <p class="text-xs text-slate-500 uppercase tracking-widest mt-1">Strategic Dispute Insights</p>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="text-xs bg-emerald-500/10 text-emerald-500 px-3 py-1 rounded-full border border-emerald-500/20">
+                <i class="fa-solid fa-circle-check mr-1 text-[10px]"></i> System Compliant
+            </span>
+            <div class="h-8 w-8 rounded-full bg-slate-700 border border-slate-600"></div>
+        </div>
+    </header>
+
+    <main class="p-8 max-w-7xl mx-auto">
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                <p class="text-slate-500 text-sm mb-1">Operational Savings</p>
+                <h2 class="text-3xl font-bold text-white">$1.2M</h2>
+                <p class="text-emerald-400 text-xs mt-2"><i class="fa-solid fa-arrow-up mr-1"></i> 14% vs last quarter</p>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                <p class="text-slate-500 text-sm mb-1">Avg. Resolution Time</p>
+                <h2 class="text-3xl font-bold text-white">4.2 <span class="text-lg font-normal text-slate-500">hrs</span></h2>
+                <p class="text-cyan-400 text-xs mt-2">Saved 68 hours per agent</p>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                <p class="text-slate-500 text-sm mb-1">AI Trust Score (XAI)</p>
+                <h2 class="text-3xl font-bold text-white">94.8%</h2>
+                <p class="text-slate-500 text-xs mt-2">Human-in-the-loop overrides: 5.2%</p>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                <p class="text-slate-500 text-sm mb-1">Compliance Audit Gap</p>
+                <h2 class="text-3xl font-bold text-emerald-400">0.00</h2>
+                <p class="text-slate-500 text-xs mt-2">Real-time Reg E mapping active</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            
+            <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl">
+                <h3 class="text-lg font-semibold mb-6">Resolution Velocity: Manual vs. Agentic</h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span>Legacy Process (As-Is)</span>
+                            <span class="text-slate-500">72 Hours</span>
+                        </div>
+                        <div class="w-full bg-slate-800 h-3 rounded-full overflow-hidden">
+                            <div class="bg-slate-600 h-full w-full"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-cyan-400">AI Agentic Flow (To-Be)</span>
+                            <span class="text-cyan-400 font-bold">4.2 Hours</span>
+                        </div>
+                        <div class="w-full bg-slate-800 h-3 rounded-full overflow-hidden">
+                            <div class="bg-cyan-500 h-full" style="width: 6%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-8 italic border-t border-slate-800 pt-4">
+                    *Based on 15,000 monthly cases in Singapore Consumer Banking segment.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+                <div class="p-6 border-b border-slate-800 flex justify-between items-center">
+                    <h3 class="text-lg font-semibold">Live Agentic Audit Trail</h3>
+                    <span class="animate-pulse flex h-2 w-2 rounded-full bg-cyan-500"></span>
+                </div>
+                <div class="divide-y divide-slate-800">
+                    <div class="p-4 flex gap-4 items-start hover:bg-slate-800/30 transition-colors">
+                        <div class="mt-1 text-cyan-500"><i class="fa-solid fa-robot text-sm"></i></div>
+                        <div>
+                            <p class="text-sm font-medium">Case #882: Auto-Triage Complete</p>
+                            <p class="text-xs text-slate-500">OCR Evidence extracted | Confidence 92% | Merchant: Netflix</p>
+                        </div>
+                        <span class="ml-auto text-[10px] text-slate-600 uppercase">2m ago</span>
+                    </div>
+                    <div class="p-4 flex gap-4 items-start hover:bg-slate-800/30 transition-colors">
+                        <div class="mt-1 text-emerald-500"><i class="fa-solid fa-shield-halved text-sm"></i></div>
+                        <div>
+                            <p class="text-sm font-medium">Policy Check: Reg E Compliance</p>
+                            <p class="text-xs text-slate-500">Case #879 validated against internal rulesets | Logged to ledger</p>
+                        </div>
+                        <span class="ml-auto text-[10px] text-slate-600 uppercase">5m ago</span>
+                    </div>
+                    <div class="p-4 flex gap-4 items-start hover:bg-slate-800/30 transition-colors">
+                        <div class="mt-1 text-amber-500"><i class="fa-solid fa-user-check text-sm"></i></div>
+                        <div>
+                            <p class="text-sm font-medium">Manual Review Triggered (XAI)</p>
+                            <p class="text-xs text-slate-500">Case #875: IP Mismatch detected | Low trust score (62%)</p>
+                        </div>
+                        <span class="ml-auto text-[10px] text-slate-600 uppercase">12m ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
